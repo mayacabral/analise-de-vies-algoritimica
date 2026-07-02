@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ambientes
+.venv/
+venv/
+env/
+
+# SO
+Thumbs.db
+.DS_Store
